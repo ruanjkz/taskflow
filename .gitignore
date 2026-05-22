@@ -3,5 +3,8 @@ dist/
 src-tauri/target/
 src-tauri/gen/
 *.log
+*.tsbuildinfo
 .DS_Store
 .superpowers/
+.vscode/
+.idea/
